@@ -360,6 +360,121 @@
 }
 
 
+/* =========================================================
+   AREAS WE SERVE: TOWN SUBMENU
+   Desktop: hovering or focusing a town opens its pages in a
+   flyout to the right. Mobile: town name as a small heading
+   with its pages listed underneath.
+========================================================= */
+
+.cam-submenu-group {
+    position: relative;
+}
+
+
+.cam-submenu-trigger strong {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 8px;
+}
+
+
+.cam-submenu-arrow {
+    flex: 0 0 auto;
+
+    width: 15px;
+    height: 15px;
+
+    color: var(--cam-muted);
+
+    transition: transform 150ms ease;
+}
+
+
+.cam-submenu-group:hover > .cam-submenu-trigger,
+.cam-submenu-group:focus-within > .cam-submenu-trigger {
+    background: #f7f9fc;
+}
+
+
+.cam-submenu-group:hover .cam-submenu-arrow,
+.cam-submenu-group:focus-within .cam-submenu-arrow {
+    color: var(--cam-blue);
+
+    transform: translateX(2px);
+}
+
+
+.cam-submenu-group.is-current > .cam-submenu-trigger {
+    background: #f2f6fb;
+}
+
+
+.cam-submenu-group.is-current > .cam-submenu-trigger strong {
+    color: var(--cam-blue);
+}
+
+
+.cam-submenu {
+    position: absolute;
+
+    top: -9px;
+    left: 100%;
+
+    z-index: 925;
+
+    display: none;
+
+    /* invisible bridge so the pointer can move across without closing it */
+    padding-left: 12px;
+}
+
+
+.cam-submenu-group:hover > .cam-submenu,
+.cam-submenu-group:focus-within > .cam-submenu {
+    display: block;
+}
+
+
+.cam-submenu-panel {
+    width: 290px;
+
+    padding: 9px;
+
+    border: 1px solid var(--cam-line);
+    border-radius: 14px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 18px 45px
+        rgba(13, 34, 71, 0.13);
+}
+
+
+.cam-mobile-subhead {
+    display: block;
+
+    padding: 10px 12px 4px;
+
+    color: var(--cam-text);
+
+    font-size: 0.78rem;
+    font-weight: 700;
+
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+
+.cam-mobile-sublink {
+    margin-left: 12px;
+}
+
+
 
 /* =========================================================
    HEADER ACTIONS

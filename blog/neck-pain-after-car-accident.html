@@ -85,7 +85,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/css/header.css">
+    <link rel="stylesheet" href="../assets/css/header.css?v=20261129">
     <link rel="stylesheet" href="../assets/css/blog.css">
     <script src="../assets/js/header.js" defer></script>
     <script src="../assets/js/lead-tracking.js" defer></script>
@@ -134,25 +134,35 @@
                     </div>
                 </details>
 
-                <details class="cam-dropdown">
+                <details class="cam-dropdown cam-areas">
                     <summary class="cam-dropdown-summary">
                         Areas We Serve
                         <svg class="cam-dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
                     </summary>
 
                     <div class="cam-dropdown-menu">
-                        <a class="cam-dropdown-link" href="../physiotherapy-airdrie.html">
-                            <strong>Airdrie</strong>
-                            <span>Physiotherapy for Airdrie residents.</span>
-                        </a>
-                        <a class="cam-dropdown-link" href="../mva-physiotherapy-airdrie.html">
-                            <strong>MVA Physiotherapy for Airdrie</strong>
-                            <span>Car accident rehab for Airdrie drivers.</span>
-                        </a>
-                        <a class="cam-dropdown-link" href="../vestibular-physiotherapy-airdrie.html">
-                            <strong>Vestibular Physiotherapy for Airdrie</strong>
-                            <span>Vertigo and dizziness care for Airdrie.</span>
-                        </a>
+                        <div class="cam-submenu-group">
+                            <a class="cam-dropdown-link cam-submenu-trigger" href="../physiotherapy-airdrie.html" aria-haspopup="true">
+                                <strong>Airdrie <svg class="cam-submenu-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></strong>
+                                <span>Physiotherapy for Airdrie residents.</span>
+                            </a>
+                            <div class="cam-submenu" role="group" aria-label="Airdrie pages">
+                                <div class="cam-submenu-panel">
+                                    <a class="cam-dropdown-link" href="../physiotherapy-airdrie.html">
+                                        <strong>All Airdrie care</strong>
+                                        <span>Every service for Airdrie patients.</span>
+                                    </a>
+                                    <a class="cam-dropdown-link" href="../mva-physiotherapy-airdrie.html">
+                                        <strong>MVA Physiotherapy</strong>
+                                        <span>Car accident rehab for Airdrie drivers.</span>
+                                    </a>
+                                    <a class="cam-dropdown-link" href="../vestibular-physiotherapy-airdrie.html">
+                                        <strong>Vestibular Physiotherapy</strong>
+                                        <span>Vertigo and dizziness care for Airdrie.</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
                         <a class="cam-dropdown-link" href="../physiotherapy-carstairs.html">
                             <strong>Carstairs</strong>
                             <span>Our Crossfield clinic, minutes from Carstairs.</span>
@@ -204,9 +214,10 @@
                     </summary>
 
                     <div class="cam-mobile-dropdown-links">
-                        <a class="cam-mobile-dropdown-link" href="../physiotherapy-airdrie.html">Airdrie</a>
-                        <a class="cam-mobile-dropdown-link" href="../mva-physiotherapy-airdrie.html">MVA Physiotherapy for Airdrie</a>
-                        <a class="cam-mobile-dropdown-link" href="../vestibular-physiotherapy-airdrie.html">Vestibular Physiotherapy for Airdrie</a>
+                        <span class="cam-mobile-subhead">Airdrie</span>
+                        <a class="cam-mobile-dropdown-link cam-mobile-sublink" href="../physiotherapy-airdrie.html">All Airdrie care</a>
+                        <a class="cam-mobile-dropdown-link cam-mobile-sublink" href="../mva-physiotherapy-airdrie.html">MVA Physiotherapy</a>
+                        <a class="cam-mobile-dropdown-link cam-mobile-sublink" href="../vestibular-physiotherapy-airdrie.html">Vestibular Physiotherapy</a>
                         <a class="cam-mobile-dropdown-link" href="../physiotherapy-carstairs.html">Carstairs</a>
                     </div>
                 </details>
