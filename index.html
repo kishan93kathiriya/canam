@@ -147,7 +147,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="assets/css/header.css?v=20261129">
+    <link rel="stylesheet" href="assets/css/header.css?v=20261130">
+    <link rel="stylesheet" href="assets/css/footer.css?v=20261130">
     <script src="assets/js/header.js" defer></script>
     <script src="assets/js/lead-tracking.js" defer></script>
 
@@ -183,7 +184,7 @@
         .skip { position: absolute; left: 16px; top: -60px; z-index: 50; padding: 10px 16px; border-radius: 999px; background: #fff; color: var(--ink); font-weight: 600; }
         .skip:focus { top: 16px; }
 
-        .wrap { max-width: 1200px; margin: 0 auto; }
+        .wrap { max-width: 1280px; margin: 0 auto; }
         .section { padding: 120px 24px; }
         .bg-grey { background: var(--grey); }
         .center { text-align: center; }
@@ -261,7 +262,7 @@
         .chips li { padding: 7px 12px; border-radius: 999px; background: var(--grey); font-size: 13px; font-weight: 500; }
         .chips-outline li { background: transparent; border: 1px solid var(--line); }
         .svc-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: auto; padding-top: 8px; font-size: 14px; font-weight: 600; }
-        .carousel-nav { display: flex; justify-content: flex-end; gap: 10px; max-width: 1200px; margin: 24px auto 0; padding: 0 24px; }
+        .carousel-nav { display: flex; justify-content: flex-end; gap: 10px; max-width: 1280px; margin: 24px auto 0; padding: 0 24px; }
         .carousel-nav button { width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--ink); background: transparent; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
         .carousel-nav button:hover { background: var(--ink); color: #fff; }
 
@@ -269,13 +270,13 @@
         .about-copy { max-width: 820px; margin: 0 auto; text-align: center; }
         .about-copy p.lead { margin-top: 22px; font-size: 18px; line-height: 1.65; }
         .about-copy .strong { color: var(--ink); }
-        .photo-pair { max-width: 1200px; margin: 64px auto 0; display: flex; flex-wrap: wrap; gap: 20px; }
+        .photo-pair { max-width: 1280px; margin: 64px auto 0; display: flex; flex-wrap: wrap; gap: 20px; }
         .photo-pair img { min-width: 0; height: 600px; object-fit: cover; border-radius: var(--radius); }
         .photo-pair img:first-child { flex: 1 1 380px; }
         .photo-pair img:last-child { flex: 1.4 1 480px; }
 
         /* ---------- Home care + locations ---------- */
-        .card-pair { max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 20px; }
+        .card-pair { max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 20px; }
         .card-photo { flex: 1.25 1 480px; min-width: 0; position: relative; min-height: 620px; border-radius: var(--radius); overflow: hidden; color: #fff; display: flex; flex-direction: column; justify-content: flex-end; background: var(--navy); }
         .card-photo > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
         .card-photo .scrim { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(10,16,28,.85) 0%, rgba(10,16,28,.35) 50%, rgba(10,16,28,0) 75%); }
@@ -334,7 +335,7 @@
         .hours-row + .hours-row { padding-top: 10px; border-top: 1px solid rgba(13,27,51,.15); }
 
         /* ---------- Inquiry ---------- */
-        .inquiry { max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px 72px; padding: clamp(28px, 4vw, 56px); border-radius: 26px; background: var(--grey); }
+        .inquiry { max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px 72px; padding: clamp(28px, 4vw, 56px); border-radius: 26px; background: var(--grey); }
         .inquiry .intro { flex: 1 1 300px; }
         .inquiry .intro h2 { margin-top: 14px; font-size: clamp(34px, 4vw, 52px); font-weight: 600; letter-spacing: -.03em; line-height: 1.04; }
         .inquiry .intro p.lead { margin-top: 16px; }
@@ -353,18 +354,6 @@
         .form-status.err { color: #A3262A; }
 
         /* ---------- Footer ---------- */
-        .footer { background: var(--ink); color: #fff; padding: 80px 24px 40px; }
-        .footer-cols { display: flex; flex-wrap: wrap; gap: 40px 56px; justify-content: space-between; }
-        .footer .brand { flex: 1 1 260px; max-width: 340px; }
-        .footer .brand img { height: 72px; width: auto; }
-        .footer .brand p { margin-top: 20px; font-size: 15px; line-height: 1.6; color: rgba(255,255,255,.75); }
-        .footer-col { flex: 0 1 220px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.55; color: rgba(255,255,255,.85); }
-        .footer-col .label { margin-bottom: 6px; font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-soft); }
-        .footer-col a { color: rgba(255,255,255,.85); text-decoration: none; }
-        .footer-col a:hover { color: #fff; text-decoration: underline; }
-        .footer-col .btn { align-self: flex-start; margin-top: 8px; min-height: 44px; padding: 0 22px; font-size: 14px; }
-        .footer-col .btn:hover { text-decoration: none; }
-        .footer-bottom { margin-top: 64px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.14); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: rgba(255,255,255,.65); }
 
 
         @media (max-width: 760px) {
@@ -951,40 +940,46 @@
     </main>
 
     <!-- Footer -->
-    <footer class="footer">
-        <div class="wrap">
-            <div class="footer-cols">
-                <div class="brand">
+    <footer class="cam-footer">
+        <div class="cam-footer-inner">
+            <div class="cam-footer-cols">
+                <div class="cam-footer-brand">
                     <img src="assets/images/home/logo-white.png" width="240" height="200" loading="lazy" alt="Can-Am Physical Therapy &amp; Rehab">
                     <p>Physiotherapy and rehabilitation for Airdrie, Crossfield, Calgary and surrounding locations in Alberta.</p>
                 </div>
-                <div class="footer-col" style="flex-basis: 180px">
-                    <p class="label">Explore</p>
+                <div class="cam-footer-col is-wide">
+                    <p class="cam-footer-label">Services</p>
+                    <a href="concussion-physiotherapy.html">Concussion Physiotherapy</a>
+                    <a href="vestibular-physiotherapy.html">Vestibular Physiotherapy</a>
+                    <a href="pelvic-floor-physiotherapy.html">Pelvic Floor Physiotherapy</a>
+                    <a href="mva-physiotherapy.html">MVA Physiotherapy</a>
+                </div>
+                <div class="cam-footer-col is-wide">
+                    <p class="cam-footer-label">Explore</p>
                     <a href="#conditions">Conditions</a>
-                    <a href="#treatments">Treatments</a>
                     <a href="#team">Our Team</a>
                     <a href="#home-care">Home Visits</a>
                     <a href="blog/">Blog</a>
                     <a href="physiotherapy-airdrie.html">Physiotherapy for Airdrie</a>
                     <a href="physiotherapy-carstairs.html">Physiotherapy near Carstairs</a>
                 </div>
-                <div class="footer-col">
-                    <p class="label">Visit</p>
+                <div class="cam-footer-col is-visit">
+                    <p class="cam-footer-label">Visit</p>
                     <span>818 Railway St, Crossfield, AB T0M 0S0</span>
-                    <a href="https://maps.app.goo.gl/7uKZRmuKrnVUA9We9" target="_blank" rel="noopener" style="color: #fff; font-weight: 600">Google Maps →</a>
-                    <span style="margin-top: 8px">Mon - Fri: 8:00 AM - 7:00 PM</span>
+                    <a class="cam-footer-map" href="https://maps.app.goo.gl/7uKZRmuKrnVUA9We9" target="_blank" rel="noopener">Google Maps →</a>
+                    <span>Mon - Fri: 8:00 AM - 7:00 PM</span>
                     <span>Saturday: 9:00 AM - 7:00 PM</span>
                     <span>Sunday: Closed</span>
                 </div>
-                <div class="footer-col">
-                    <p class="label">Contact</p>
+                <div class="cam-footer-col">
+                    <p class="cam-footer-label">Contact</p>
                     <a href="tel:+15878970676">+1 (587) 897-0676</a>
                     <a href="tel:+15878991653">+1 (587) 899-1653</a>
                     <a href="mailto:admin@canamrehab.com">admin@canamrehab.com</a>
-                    <a class="btn btn-gold" href="https://canamrehab.janeapp.com/" target="_blank" rel="noopener">Book Appointment</a>
+                    <a class="cam-footer-book" href="https://canamrehab.janeapp.com/" target="_blank" rel="noopener">Book Appointment</a>
                 </div>
             </div>
-            <div class="footer-bottom">
+            <div class="cam-footer-bottom">
                 <span>© <span data-year>2026</span> Can-Am Physical Therapy &amp; Rehab</span>
                 <span>Crossfield, Alberta</span>
             </div>

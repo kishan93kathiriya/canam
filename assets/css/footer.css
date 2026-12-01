@@ -1,0 +1,23 @@
+/* Shared site footer (same markup on every page, written by the footer script) */
+.cam-footer { background: #0D1B33; color: #fff; padding: 80px 24px 40px; font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+.cam-footer *, .cam-footer *::before, .cam-footer *::after { box-sizing: border-box; }
+.cam-footer-inner { max-width: 1280px; margin: 0 auto; }
+.cam-footer-cols { display: flex; flex-wrap: wrap; gap: 40px 48px; justify-content: space-between; }
+.cam-footer-brand { flex: 1 1 240px; max-width: 280px; }
+.cam-footer-brand img { display: block; height: 72px; width: auto; max-width: 100%; }
+.cam-footer-brand p { margin: 20px 0 0; font-size: 15px; line-height: 1.6; color: rgba(255,255,255,.75); }
+.cam-footer-col { flex: 0 1 180px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.55; color: rgba(255,255,255,.85); }
+.cam-footer-col.is-wide { flex-basis: 190px; }
+.cam-footer-col.is-visit { flex-basis: 225px; }
+.cam-footer-label { margin: 0 0 6px; font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #F2CF7A; }
+.cam-footer-col a { color: rgba(255,255,255,.85); text-decoration: none; }
+.cam-footer-col a:hover { color: #fff; text-decoration: underline; }
+.cam-footer-col .cam-footer-map { margin-bottom: 8px; color: #fff; font-weight: 600; }
+.cam-footer-book { align-self: flex-start; display: inline-flex; align-items: center; justify-content: center; margin-top: 8px; min-height: 44px; padding: 0 22px; border-radius: 999px; background: #E8B84B; color: #0D1B33 !important; font-size: 14px; font-weight: 600; text-decoration: none !important; transition: background-color .2s ease; }
+.cam-footer-book:hover { background: #F2CF7A; }
+.cam-footer-bottom { margin-top: 64px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.14); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: rgba(255,255,255,.65); }
+
+@media (max-width: 760px) {
+    .cam-footer { padding: 64px 20px 32px; }
+    .cam-footer-bottom { margin-top: 48px; }
+}

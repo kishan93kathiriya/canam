@@ -3206,7 +3206,8 @@
 
     </style>
 
-    <link rel="stylesheet" href="assets/css/header.css?v=20261129">
+    <link rel="stylesheet" href="assets/css/header.css?v=20261130">
+    <link rel="stylesheet" href="assets/css/footer.css?v=20261130">
     <script src="assets/js/header.js" defer></script>
     <script src="assets/js/lead-tracking.js" defer></script>
 </head>
@@ -3216,7 +3217,7 @@
 <body>
 
     <!-- =====================================================
-         MASTER HEADER (styles: assets/css/header.css, behaviour: assets/js/header.js)
+         MASTER HEADER (styles: assets/css/header.css?v=20261130, behaviour: assets/js/header.js)
     ====================================================== -->
     <a class="cam-skip-link" href="#main-content">Skip to main content</a>
 
@@ -4751,7 +4752,51 @@
 
     <!-- Shared Footer -->
 
-    <div id="site-footer"></div>
+    <footer class="cam-footer">
+        <div class="cam-footer-inner">
+            <div class="cam-footer-cols">
+                <div class="cam-footer-brand">
+                    <img src="assets/images/home/logo-white.png" width="240" height="200" loading="lazy" alt="Can-Am Physical Therapy &amp; Rehab">
+                    <p>Physiotherapy and rehabilitation for Airdrie, Crossfield, Calgary and surrounding locations in Alberta.</p>
+                </div>
+                <div class="cam-footer-col is-wide">
+                    <p class="cam-footer-label">Services</p>
+                    <a href="concussion-physiotherapy.html">Concussion Physiotherapy</a>
+                    <a href="vestibular-physiotherapy.html">Vestibular Physiotherapy</a>
+                    <a href="pelvic-floor-physiotherapy.html">Pelvic Floor Physiotherapy</a>
+                    <a href="mva-physiotherapy.html">MVA Physiotherapy</a>
+                </div>
+                <div class="cam-footer-col is-wide">
+                    <p class="cam-footer-label">Explore</p>
+                    <a href="index.html#conditions">Conditions</a>
+                    <a href="index.html#team">Our Team</a>
+                    <a href="index.html#home-care">Home Visits</a>
+                    <a href="blog/">Blog</a>
+                    <a href="physiotherapy-airdrie.html">Physiotherapy for Airdrie</a>
+                    <a href="physiotherapy-carstairs.html">Physiotherapy near Carstairs</a>
+                </div>
+                <div class="cam-footer-col is-visit">
+                    <p class="cam-footer-label">Visit</p>
+                    <span>818 Railway St, Crossfield, AB T0M 0S0</span>
+                    <a class="cam-footer-map" href="https://maps.app.goo.gl/7uKZRmuKrnVUA9We9" target="_blank" rel="noopener">Google Maps →</a>
+                    <span>Mon - Fri: 8:00 AM - 7:00 PM</span>
+                    <span>Saturday: 9:00 AM - 7:00 PM</span>
+                    <span>Sunday: Closed</span>
+                </div>
+                <div class="cam-footer-col">
+                    <p class="cam-footer-label">Contact</p>
+                    <a href="tel:+15878970676">+1 (587) 897-0676</a>
+                    <a href="tel:+15878991653">+1 (587) 899-1653</a>
+                    <a href="mailto:admin@canamrehab.com">admin@canamrehab.com</a>
+                    <a class="cam-footer-book" href="https://canamrehab.janeapp.com/" target="_blank" rel="noopener">Book Appointment</a>
+                </div>
+            </div>
+            <div class="cam-footer-bottom">
+                <span>© <span data-year>2026</span> Can-Am Physical Therapy &amp; Rehab</span>
+                <span>Crossfield, Alberta</span>
+            </div>
+        </div>
+    </footer>
 
 
 
@@ -4790,33 +4835,6 @@
          SHARED COMPONENTS
     ====================================================== -->
 
-    <script>
-        async function loadSharedFooter() {
-            const mount = document.getElementById("site-footer");
-
-            if (!mount) {
-                return;
-            }
-
-            try {
-                const response = await fetch("components/footer.html");
-
-                if (!response.ok) {
-                    throw new Error("Unable to load components/footer.html");
-                }
-
-                mount.innerHTML = await response.text();
-
-                if (window.lucide) {
-                    window.lucide.createIcons({ attrs: { "stroke-width": 1.9 } });
-                }
-            } catch (error) {
-                console.error("Shared footer failed to load:", error);
-            }
-        }
-
-        window.addEventListener("DOMContentLoaded", loadSharedFooter);
-    </script>
 
 
 </body>

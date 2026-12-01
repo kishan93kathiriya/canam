@@ -12,7 +12,7 @@ a:hover { color: var(--ink); }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .skip { position: absolute; left: 16px; top: -60px; z-index: 1000; padding: 10px 16px; border-radius: 999px; background: #fff; color: var(--ink); font-weight: 600; }
 .skip:focus { top: 16px; }
-.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.wrap { max-width: 1328px; margin: 0 auto; padding: 0 24px; }
 .section { padding: 88px 0; }
 .grey { background: var(--grey); }
 .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
@@ -76,9 +76,6 @@ a:hover { color: var(--ink); }
 .cta .btn-outline { border-color: rgba(255,255,255,.6); color: #fff; }
 .cta .btn-outline:hover { background: rgba(255,255,255,.12); }
 
-.footer { background: var(--ink); color: rgba(255,255,255,.8); padding: 48px 24px; border-top: 1px solid rgba(255,255,255,.12); }
-.footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px; padding: 0; }
-.footer a { color: #fff; }
 
 /* Cards: symptom cards and service cards */
 .cards { margin-top: 36px; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }

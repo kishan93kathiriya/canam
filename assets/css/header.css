@@ -96,7 +96,7 @@
     align-items: center;
     justify-content: space-between;
 
-    width: min(1180px, calc(100% - 40px));
+    width: min(1280px, calc(100% - 40px));
 
     min-height: 82px;
 
@@ -616,7 +616,7 @@
 .cam-mobile-nav-inner {
     display: grid;
 
-    width: min(100% - 32px, 1180px);
+    width: min(100% - 32px, 1280px);
 
     margin: 0 auto;
 
@@ -836,7 +836,7 @@
 @media (max-width: 860px) {
 
     .cam-header-shell {
-        width: min(100% - 30px, 1180px);
+        width: min(100% - 30px, 1280px);
 
         min-height: 74px;
     }

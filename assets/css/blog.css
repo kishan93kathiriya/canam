@@ -27,7 +27,7 @@ a:hover { color: var(--ink); }
 .skip { position: absolute; left: 16px; top: -60px; z-index: 1000; padding: 10px 16px; border-radius: 999px; background: #fff; color: var(--ink); font-weight: 600; }
 .skip:focus { top: 16px; }
 
-.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.wrap { max-width: 1328px; margin: 0 auto; padding: 0 24px; }
 .crumbs { padding-top: 22px; font-size: 14px; color: var(--muted); }
 .crumbs a { color: var(--muted); }
 .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
@@ -63,7 +63,7 @@ a:hover { color: var(--ink); }
 .post-head h1 { margin-top: 14px; font-size: clamp(36px, 5.4vw, 60px); line-height: 1.04; letter-spacing: -.03em; }
 .post-head .dek { margin-top: 18px; font-size: 19px; line-height: 1.6; color: var(--muted); }
 .post-head .byline { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; color: var(--muted); }
-.post-hero { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.post-hero { max-width: 1328px; margin: 0 auto; padding: 0 24px; }
 .post-hero img { width: 100%; max-height: 560px; object-fit: cover; border-radius: 22px; }
 
 .post-body { max-width: 720px; margin: 0 auto; padding: 48px 24px 24px; font-size: 18px; line-height: 1.75; color: var(--body); }
@@ -89,9 +89,6 @@ a:hover { color: var(--ink); }
 .post-cta p { margin: 14px auto 0; max-width: 520px; font-size: 17px; line-height: 1.6; color: rgba(255,255,255,.82); }
 .post-cta .ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 26px; }
 
-.blog-footer { background: var(--ink); color: rgba(255,255,255,.8); padding: 44px 24px; }
-.blog-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px; padding: 0; }
-.blog-footer a { color: #fff; }
 
 @media (max-width: 760px) {
     .post-card--featured { grid-template-columns: 1fr; gap: 0; }
